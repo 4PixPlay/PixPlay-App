@@ -1,4 +1,8 @@
 versions:
+  - version: '0.15.2'
+    releaseDate: '2026-12-02'
+    changes:
+      - 'رفع خطای ورود به حساب کاربری هنگام استفاده از پروکسی یا VPN'
   - version: '0.15.1'
     releaseDate: '2026-11-05'
     changes:
